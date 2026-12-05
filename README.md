@@ -57,10 +57,12 @@ Usare el SO Raspberry Pi OS Lite ya que consume un maximo de 70MB de RAM en repo
 ### OBSTACULOS
 #### 1.- Alojamiento
 **Sintoma**. El principal problema es que el programa debe de estar siempre en ejecucion por lo que necesito algo que haga de servidor sin que consuma demasiada luz, esto hace que mi ordenador personal quede fuera del abanico de las opciones.
+
 **Posibles Soluciones**
 Esto me daja dos soluciones posibles:
 1.- Comprar una Raspberry.
 2.- Buscar algun Host obline con la opcion gratuita ya que no quiero estar ligado a ninguna subscriopcion mas.
+
 **Fecha**
 02-12-2026
 

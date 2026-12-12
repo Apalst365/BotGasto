@@ -4,18 +4,25 @@ Es un bot de telegram que se encargara de leer mis gastos personales y me permit
 ## Primera version
 '/gasto <importe> <tipo> <entidad>' guarda el gasto.
 '/resumen' muestra los gastos totales del mes ordenados por categorias.
+'/borrar' elimina el gasto que tu quiera en funcion al id
 
 ## Ideas futuras
-Multiusuario
-Exportar a excel
-Graficas
-Avisos por exceso de gasto
-Calculos a largo plazo
-Planificacion automatica de gasto
-Recortes de presupuesto
-Interconexion con mas bots para hacer un asistente completo
-Guardado automatico de gastos
-Filtros para el resumen (/resumen mes, /resumen <tipo>, etc)
+- Eliminar gasto
+- Filtros para el resumen (/resumen mes, /resumen <tipo>, etc)
+- Confirmacion de gasto
+- Vincular con la app del banco
+- Ingresos
+- Saldo
+- Multiusuario
+- Exportar a excel
+- Graficas
+- Avisos por exceso de gasto
+- Calculos a largo plazo
+- Planificacion automatica de gasto
+- Recortes de presupuesto
+- Interconexion con mas bots para hacer un asistente completo
+- Guardado automatico de gastos
+
 
 ## COMANDOS
 - /gasto. Despues de poner este comando deberemos de poner <importe>,<tipo>,<entidad>. Esto lo que hace es guardar el gasto que se haya producido.
@@ -30,7 +37,18 @@ El bot recibira 3 valores diferentes:
 
 ## FUCIONAMIENTO DEL SERVIDOR
 La raspberry que use para ejecutar el programa de forma constante abrira la conexion con la API y la matendra abierta por un tiempo predeterminado definido con un (timeout=<segundos>) cuando pase el tiempo la conexion se cierra y se vuelve abrir si asi lo programo.
- 
+
+## SISTEMA DE BACKUPS
+Como los componenetes que voy a usar como almacenamiento de la raspberry tienen ya bastantes años pese al hecho de que siguen funcionando no me fio de que no vayan a fallar por lo que tengo pensando una configuración de backups:
+**1.- Local**
+En un primer momento la raspberry guardara la base de datos en un usb de 8gb asi separo el sistema de los datos evitandome que si falla uno de los dos no perderlo todo.
+**2.- Ordenador**
+Como la base de datos no va a ocupar casi nada usare mi disco duro secundario de 250gb para que al encender mi ordenador este haga una copia de seguridad registrado tanto el dia como la hora.
+**3.- Disco Duro Externo**
+En el momento que mi ordenador detecte mi disco duro Externo guardara en este las copias de seguridad que no tenga, esto para mi no resulta una molestia porque el disco duro cuenta con 1tb de almacenamieto.
+
+Con esto lo que consigo es que pase lo que pase tenga siempre una copia de seguridad una en local otra en mi ordenador personal y otra en un disco duro externo.
+
 
 ### Planificacion
 **HomeLab**. Voy a necesitar un servidor ya sea una raspberry o un mini pc en un futuro tirare por lo bajo e ire a por la raspberry Zero 2 W, luego ya cuando quiera meter el NAS me planteare lo del MiniPc.
